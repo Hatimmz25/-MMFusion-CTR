@@ -1,0 +1,69 @@
+﻿# Datasets
+data/
+datasets/
+*.parquet
+*.npy
+*.npz
+
+# Model checkpoints
+*.pt
+*.pth
+*.model
+*.ckpt
+checkpoints/
+
+# Competition submissions
+*.zip
+prediction.csv
+submission/
+submission_record.json
+
+# Generated private artifacts
+outputs/
+artifacts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+kaggle.json
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vs/
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db

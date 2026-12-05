@@ -1,0 +1,37 @@
+{
+  "experiment": "E2",
+  "dataset": "MicroLens_1M_x2",
+  "embeddings": "official PCA",
+  "model": "AMSI-Net",
+  "config": {
+    "seed": 20242025,
+    "batch_size": 512,
+    "epochs": 3,
+    "lr": 0.001,
+    "weight_decay": 1e-06,
+    "history_len": 50,
+    "recent_k": 5,
+    "id_dim": 32,
+    "tag_dim": 16,
+    "dim": 64,
+    "dropout": 0.1
+  },
+  "counts": {
+    "train": 6155540,
+    "valid": 340220,
+    "test": 343025
+  },
+  "best_epoch": 3,
+  "val_auc": 0.7690595206378181,
+  "val_logloss": 0.42251641171807397,
+  "trainable_parameters": 3452915,
+  "training_minutes": 14.991207304966668,
+  "torch_version": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "catalog_sha256": "66761c006253617e9ebb44a691470943cb3537e758a887d123e9550fc156f11d",
+  "split_sha256": {
+    "train": "4d448c66dd919263f27190386dab6de1c6fd3ff3a37a15eddaf18aa2bd8d2a0a",
+    "valid": "b201225b97f482724faff6239c43e10591d209fc69c60c3de7a8dac025c76a93",
+    "test": "119a47cf6596912ebcc5ca009b137610c7b0f61ad4878630b6d57d3b9efbb4cf"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "experiment": "E3",
+  "dataset": "MicroLens_1M_x2",
+  "embeddings": "AMGF",
+  "model": "AMSI-Net",
+  "config": {
+    "seed": 20242025,
+    "batch_size": 512,
+    "epochs": 3,
+    "lr": 0.001,
+    "weight_decay": 1e-06,
+    "history_len": 50,
+    "recent_k": 5,
+    "id_dim": 32,
+    "tag_dim": 16,
+    "dim": 64,
+    "dropout": 0.1
+  },
+  "counts": {
+    "train": 6155540,
+    "valid": 340220,
+    "test": 343025
+  },
+  "best_epoch": 3,
+  "val_auc": 0.7691481992819168,
+  "val_logloss": 0.42232717172023027,
+  "trainable_parameters": 3452915,
+  "training_minutes": 15.230556390083335,
+  "torch_version": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "catalog_sha256": "bddc8e4ccbd4d9774fff438b3b4a6b4202eccbcce1579ca2152eaa96e37f5b6e",
+  "split_sha256": {
+    "train": "4d448c66dd919263f27190386dab6de1c6fd3ff3a37a15eddaf18aa2bd8d2a0a",
+    "valid": "b201225b97f482724faff6239c43e10591d209fc69c60c3de7a8dac025c76a93",
+    "test": "119a47cf6596912ebcc5ca009b137610c7b0f61ad4878630b6d57d3b9efbb4cf"
+  },
+  "original_catalog_sha256": "66761c006253617e9ebb44a691470943cb3537e758a887d123e9550fc156f11d",
+  "model_source_sha256": "1d3da978d75eabc2dad4d129e78ec6e735f01eaab1af05f81ff416b432530c30",
+  "amgf_metadata": {
+    "experiment": "AMGF",
+    "dataset": "MicroLens_1M_x2",
+    "seed": 20242025,
+    "text_dim": 768,
+    "image_dim": 1024,
+    "hidden_dim": 256,
+    "output_dim": 128,
+    "trainable_parameters": 624768,
+    "training_events": 1169718,
+    "internal_validation_events": 61390,
+    "batch_size": 512,
+    "temperature": 0.1,
+    "learning_rate": 0.0003,
+    "epochs_completed": 10,
+    "best_validation_bpr_loss": 0.5447932707465303,
+    "training_minutes": 11.047494455178578,
+    "mean_text_gate": 0.6579244136810303,
+    "mean_image_gate": 0.3420755863189697
+  },
+  "amgf_source": "/kaggle/input/notebooks/hatimmz/04-mmctr-task1-multimodal-fusion/amgf_artifacts",
+  "factorial_auc_interaction": -0.00011932135590131399
+}

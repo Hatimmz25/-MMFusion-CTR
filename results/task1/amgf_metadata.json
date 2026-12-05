@@ -1,0 +1,20 @@
+{
+    "experiment": "AMGF",
+    "dataset": "MicroLens_1M_x2",
+    "seed": 20242025,
+    "text_dim": 768,
+    "image_dim": 1024,
+    "hidden_dim": 256,
+    "output_dim": 128,
+    "trainable_parameters": 624768,
+    "training_events": 1169718,
+    "internal_validation_events": 61390,
+    "batch_size": 512,
+    "temperature": 0.1,
+    "learning_rate": 0.0003,
+    "epochs_completed": 10,
+    "best_validation_bpr_loss": 0.5447932707465303,
+    "training_minutes": 11.047494455178578,
+    "mean_text_gate": 0.6579244136810303,
+    "mean_image_gate": 0.3420755863189697
+}

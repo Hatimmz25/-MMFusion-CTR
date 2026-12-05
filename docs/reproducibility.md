@@ -1,0 +1,10 @@
+# Reproduce on Kaggle
+
+1. Obtain the authorized MicroLens_1M_x2 dataset from ModelScope and the official baseline from the challenge repository. Do not use x1. Create a private Kaggle dataset containing `data/MicroLens_1M_x2/` and `official_baseline/`. The data folder must contain train.parquet, valid.parquet, test_unlabeled.parquet, item_info.parquet and item_raw_feature.parquet. Retain upstream licenses and terms.
+2. Import the notebooks into Kaggle. Replace the original account-specific input paths with your own mounted paths. Enable internet when installing dependencies. Use a GPU for notebooks 03–07 (recorded Tesla T4, Python 3.13, torch 2.11.0+cu130); CPU is sufficient for 02 and 09. The original runs used approximately 31 GB host RAM.
+3. Run 02 for EDA, then 03 for the official DIN baseline. The 10% debug run is optional for the final comparison; the full run is E0.
+4. Run 04 to train AMGF and export the catalog. Save the notebook version and its output artifacts. Attach that saved output to 05 and 07; adjust AMGF_DIR if needed. The last two packaging cells in the public 04 notebook are unexecuted additions from the supplied archive; run them to persist artifacts.
+5. Run 05 (E1, AMGF + DIN), 06 (E2, PCA + AMSI-Net), and 07 (E3, AMGF + AMSI-Net). Save each notebook version and output archive. Some comparison values are recorded constants from earlier runs; update them if rerunning experiments.
+6. Attach the saved 07 output to 09, run all cells, and retain the private reproducibility archive separately. Submit only FINAL_Codabench_E3.zip to the competition; it contains prediction.csv with ID and Task1&2, 343,025 rows.
+
+The supplied notebooks contain the original experiment code, not a newly executed end-to-end pipeline. Notebook 04 uses an earlier successful run because the supplied copy stopped during data loading. Its recorded training time differs slightly from the final catalog metadata. Raw data and individual prediction previews were removed from selected public outputs. Notebooks 00 and 01 were not supplied; the dataset preparation steps above replace them. No GPU rerun was performed during repository packaging.
